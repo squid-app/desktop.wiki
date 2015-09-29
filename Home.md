@@ -1,1 +1,3 @@
-Welcome to the desktop wiki!
+Squid Destop wiki:
+
+* fonts and colors
